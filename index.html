@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Addition Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Picture Addition</h1>
+      <div class="progress">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <p class="progress-text" id="progressText">Question 1 of 50</p>
+    </header>
+
+    <section class="card" id="quizCard">
+      <p class="question-number" id="questionNumber"></p>
+      <p class="question-text">How many altogether?</p>
+      <div class="picture-row" id="pictureRow">
+        <div class="image-group" id="groupOne"></div>
+        <div class="plus">+</div>
+        <div class="image-group" id="groupTwo"></div>
+      </div>
+      <div class="options" id="optionsContainer"></div>
+    </section>
+
+    <section class="card result" id="resultCard" hidden>
+      <h2>Great job!</h2>
+      <p class="score" id="scoreText"></p>
+      <button class="btn" id="restartBtn">Restart</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
